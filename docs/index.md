@@ -1,7 +1,14 @@
 # Boubacar Danzié Sanogo
 
-**Ingénieur Réseaux, Infrastructures & Cybersécurité**  
-Mastère Expert Réseaux, Infrastructure & Sécurité (RNCP39781 — IMIE Paris) · Master Réseaux & Télécoms · Certifié **ISC2 CC** (10/2026)
+<div class="hero-profil">
+  <img src="assets/img/profil.jpg" alt="Boubacar Danzié Sanogo">
+  <div>
+    <h1>Boubacar Danzié Sanogo</h1>
+    <p><strong>Ingénieur Réseaux, Infrastructures &amp; Cybersécurité</strong><br>
+    Mastère Expert Réseaux, Infrastructure &amp; Sécurité (RNCP39781 — IMIE Paris) · Master Réseaux &amp; Télécoms · Certifié ISC2 CC (10/2026)</p>
+  </div>
+</div>
+
 
 Plusieurs années d'expérience terrain en exploitation d'infrastructures critiques (télécoms, NOC, réseaux d'entreprise), complétés par des labs orientés **résilience (PCA/PRA)**, **sécurité opérationnelle (Wazuh/SIEM)**, **audit/GRC** et **automatisation (Terraform, Ansible, GitLab CI/CD)**.
 
