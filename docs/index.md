@@ -1,45 +1,26 @@
 # Boubacar Danzié Sanogo
 
 **Ingénieur Réseaux, Infrastructures & Cybersécurité**  
-Mastère 2 Expert Réseaux, Infrastructures et Sécurité (RNCP39781 — IMIE Paris) · Certifié **ISC2 CC** · En préparation **AZ-104**
+Mastère Expert Réseaux, Infrastructure & Sécurité (RNCP39781 — IMIE Paris) · Master Réseaux & Télécoms · Certifié **ISC2 CC** (10/2026)
 
-Bienvenue sur mon portfolio technique. Ce site regroupe mes **architectures de laboratoire**, mes **tests de résilience (PCA/PRA)**, mes **audits de conformité/sécurité** et mes **write-ups offensifs**, documentés de façon synthétique et auditable.
+Plusieurs années d'expérience terrain en exploitation d'infrastructures critiques (télécoms, NOC, réseaux d'entreprise), complétés par des labs orientés **résilience (PCA/PRA)**, **sécurité opérationnelle (Wazuh/SIEM)**, **audit/GRC** et **automatisation (Terraform, Ansible, GitLab CI/CD)**.
 
----
-
-## Recherche actuelle
-
-> **Stage de fin d'études — 6 mois (à partir de février / mars 2027)**  
-> **Domaines visés :** Administration Systèmes & Réseaux, Sécurité des Infrastructures, Cloud Security ou SOC (Paris / Île-de-France, mobile).
+> **Recherche actuelle :** Alternance (3 sem. entreprise / 1 sem. formation) ou stage de fin d'études (6 mois, dès février/mars 2027) — Cergy-le-Haut (95), mobilité Île-de-France.
 
 ---
 
-## Domaines d'expertise
+## 4 axes d'intervention (selon le poste visé)
 
-| Domaine | Technologies & Pratiques |
-| :--- | :--- |
-| **Réseaux & Haute Disponibilité** | pfSense (CARP / pfsync), IPsec IKEv2, OpenVPN (L2/L3), Cisco, VLAN 802.1Q, EVE-NG |
-| **Systèmes, Identités & PCA/PRA** | Linux (Debian / Ubuntu), Samba AD / DNS, Bastion VDI (XRDP / SSSD), Docker, scripts Bash (`flock`, `mysqldump`) |
-| **Observabilité & Cybersécurité** | Wazuh SIEM, Zabbix, Prometheus, Grafana, CISO Assistant (NIS 2 / ISO 27001), Lynis, OpenSCAP, Trivy |
-| **Automatisation & ITSM** | Ansible, GLPI (ITIL v4), Git / GitHub Pages |
-
----
-
-## Projets phares
-
-- **[Résilience Multi-Sites (EVE-NG) — Refonte SI ATP](projets/atp-multisite-resilience.md)**  
-  Architecture 5 sites avec cluster pfSense HA/CARP, réplication multi-maître Samba AD (`atp.local`), PCA/PRA Nextcloud Docker (`RTO ~1 min 30 s`, `RPO ≤ 15 min`), Zabbix et Wazuh SIEM (`< 5 s`).
-- **[Automatisation & SRE — Scénova](projets/scenova-devops-sre.md)**  
-  Durcissement de serveurs automatisé via Ansible, supervision Prometheus / Grafana / `node_exporter` et analyses post-mortem.
-- **[Audit Sécurité & GRC — MedOra](projets/medora-grc-audit.md)**  
-  Évaluation NIS 2 / ISO 27001 sous CISO Assistant, audits Linux (Lynis / OpenSCAP) et scan de conteneurs Trivy (priorisation CVSS, EPSS, CISA KEV).
-- **[ITSM & ITIL v4 — NovaLog](projets/novalog-glpi-itil.md)**  
-  Déploiement de GLPI via Docker Compose, gestion des incidents/problèmes/changements, matrices SLA et CMDB.
+| Axe | Ce que je sais faire | Preuves & labs |
+| :--- | :--- | :--- |
+| **Systèmes & Réseaux** | LAN/WAN, VLAN, VPN IPsec/WireGuard, FortiGate, pfSense CARP, Active Directory / Samba AD, Linux/Windows Server | [Résilience Multi-Sites (EVE-NG)](projets/atp-multisite-resilience.md) |
+| **Cybersécurité & SOC** | Supervision P1–P4, corrélation Wazuh, vulnérabilités (Nmap, Trivy, CVSS/EPSS/KEV), durcissement (Lynis, OpenSCAP) | [Audit Sécurité & GRC (MedOra)](projets/medora-grc-audit.md) · [Write-ups](writeups/index.md) |
+| **Cloud & DevSecOps** | Proxmox VE 8, VMware ESXi, Scaleway, Terraform, Ansible, Docker, GitLab CI/CD (Gitleaks, Trivy, SBOM) | [Automatisation & SRE (Scénova)](projets/scenova-devops-sre.md) |
+| **Exploitation & ITSM** | Zabbix, Nagios, Prometheus/Grafana, GLPI (ITIL v4), CMDB, PCA/PRA, conformité NIS 2 / ISO 27001 / ANSSI | [ITSM & ITIL v4 (NovaLog)](projets/novalog-glpi-itil.md) |
 
 ---
 
-## Contact & liens
+## Repères clés
 
-- **LinkedIn :** [linkedin.com/in/Boubacar-Sanogo](https://www.linkedin.com/in/Boubacar-Sanogo)
-- **GitHub :** [github.com/bsanogo96-source](https://github.com/bsanogo96-source)
-- **Email :** [bsanogo96@gmail.com](mailto:bsanogo96@gmail.com)
+- **Certifications :** ISC2 CC (obtenu 10/2026), badges Cisco Networking Academy (`credly.com/users/boubacar-sanogo`) — en préparation : AZ-104, CCNA, RHCSA, NSE 4.
+- **Contact :** `bsanogo96@gmail.com` · `06 08 96 85 43` · [LinkedIn](https://www.linkedin.com/in/Boubacar-Sanogo) · [GitHub](https://github.com/bsanogo96-source)
