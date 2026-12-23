@@ -1,8 +1,8 @@
-<div class="hero-profil">
-  <img src="assets/img/Profil.jpg" alt="Boubacar Danzié Sanogo">
+<div style="display: flex; align-items: center; gap: 1.5rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
+  <img src="assets/img/Profil.jpg" alt="Boubacar Danzié Sanogo" style="width: 130px; height: 130px; object-fit: cover; border-radius: 50%; flex-shrink: 0;">
   <div>
-    <h1>Boubacar Danzié Sanogo</h1>
-    <p><strong>Ingénieur Réseaux, Infrastructures &amp; Cybersécurité</strong><br>
+    <h1 style="margin: 0 0 0.4rem 0;">Boubacar Danzié Sanogo</h1>
+    <p style="margin: 0;"><strong>Ingénieur Réseaux, Infrastructures &amp; Cybersécurité</strong><br>
     Mastère Expert Réseaux, Infrastructure &amp; Sécurité (RNCP39781 — IMIE Paris) · Master Réseaux &amp; Télécoms · Certifié ISC2 CC (10/2026)</p>
   </div>
 </div>
