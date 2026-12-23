@@ -47,7 +47,7 @@ Ingénieur Réseaux, Infrastructures et Cybersécurité avec plus de 8 ans d'exp
 ## Télécharger mes CV
 
 
-* CV Systèmes, Réseaux & Infrastructure
-* CV Infrastructure & Cybersécurité
-* CV Cybersécurité Opérationnelle / SOC
-* CV Cloud, Cybersécurité & DevSecOps
+* [CV Systèmes, Réseaux & Infrastructure (PDF)](../assets/cv/CV_Systemes_Reseaux_Infrastructure_Boubacar_Sanogo.pdf)
+* [CV Infrastructure & Cybersécurité (PDF)](../assets/cv/CV_Infrastructure_Cybersecurite_Boubacar_Sanogo.pdf)
+* [CV Cybersécurité Opérationnelle / SOC (PDF)](../assets/cv/CV_Cybersecurite_Operationnelle_SOC_Boubacar_Sanogo.pdf)
+* [CV Cloud, Cybersécurité & DevSecOps (PDF)](../assets/cv/CV_Cloud_Cybersecurite_DevSecOps_Boubacar_Sanogo.pdf)
