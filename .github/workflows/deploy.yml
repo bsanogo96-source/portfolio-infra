@@ -1,0 +1,28 @@
+﻿name: Déploiement MkDocs sur GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+      - master
+
+permissions:
+  contents: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Configurer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Installer MkDocs Material
+        run: pip install mkdocs-material
+
+      - name: Construire et publier sur gh-pages
+        run: mkdocs gh-deploy --force

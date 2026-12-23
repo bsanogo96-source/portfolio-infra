@@ -1,0 +1,107 @@
+# Informations générales
+site_name: Boubacar Sanogo | Réseaux, Infra & Sécurité
+site_description: Portfolio technique - Architectures réseau, résilience d'infrastructures, automatisation et cybersécurité.
+site_author: Boubacar Danzié Sanogo
+site_url: https://bsanogo96-source.github.io/portfolio-infra/
+
+# Lien vers ton dépôt GitHub (affiche le bouton en haut à droite)
+repo_name: bsanogo96-source/portfolio-infra
+repo_url: https://github.com/bsanogo96-source/portfolio-infra
+
+theme:
+  name: material
+  language: fr
+  icon:
+    repo: fontawesome/brands/github
+    logo: material/shield-lock-outline
+
+  # Bascule Mode Clair / Mode Sombre (s'adapte aussi aux préférences du navigateur)
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/weather-night
+        name: Passer en mode sombre
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: Passer en mode clair
+
+  # Fonctionnalités UX orientées documentation technique
+  features:
+    - navigation.tabs            # Onglets principaux en haut
+    - navigation.tabs.sticky     # Garde la barre d'onglets visible au scroll
+    - navigation.sections        # Regroupe proprement les rubriques dans la barre latérale
+    - navigation.top             # Bouton "Retour en haut"
+    - navigation.footer          # Boutons Précédent / Suivant en bas de page
+    - search.suggest             # Suggestions automatiques pendant la frappe
+    - search.highlight           # Surligne les termes recherchés dans la page
+    - search.share               # Bouton pour partager un lien vers une recherche
+    - content.code.copy          # Bouton copier sur chaque bloc de code
+    - content.code.annotate      # Annotations interactives dans les configs/scripts
+    - content.tabs.link          # Synchronise les onglets de code (ex: Debian / Ubuntu)
+
+# Plugins intégrés
+plugins:
+  - search:
+      lang:
+        - fr
+        - en
+
+# Extensions Markdown (blocs de code, schémas, alertes, onglets)
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+
+# Liens sociaux dans le pied de page
+extra:
+  social:
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/Boubacar-Sanogo
+      name: LinkedIn
+    - icon: fontawesome/brands/github
+      link: https://github.com/bsanogo96-source
+      name: GitHub
+    - icon: material/email
+      link: mailto:bsanogo96@gmail.com
+      name: Me contacter
+
+# Arborescence de navigation (à faire correspondre aux fichiers dans docs/)
+nav:
+  - Accueil: index.md
+  - Projets & Labs:
+      - Vue d'ensemble: projets/index.md
+      - Résilience Multi-Sites (EVE-NG): projets/atp-multisite-resilience.md
+      - Automatisation & SRE (Ansible / Grafana): projets/scenova-devops-sre.md
+      - Audit Sécurité & GRC (NIS 2 / ISO 27001): projets/medora-grc-audit.md
+      - ITSM & ITIL v4 (GLPI): projets/novalog-glpi-itil.md
+  - Cybersécurité & Write-ups:
+      - Vue d'ensemble: writeups/index.md
+      - Labs Web (PortSwigger): writeups/portswigger.md
+      - Challenges (Hack The Box): writeups/htb.md
+  - À propos & CV:
+      - Parcours & Certifications: apropos/parcours.md
+      - Me contacter: apropos/contact.md
