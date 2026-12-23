@@ -46,7 +46,6 @@ Ingénieur Réseaux, Infrastructures et Cybersécurité avec plus de 8 ans d'exp
 
 ## Télécharger mes CV
 
-*(Tu pourras ajouter tes fichiers PDF dans `docs/assets/cv/` plus tard pour activer les liens de téléchargement)*
 
 * CV Systèmes, Réseaux & Infrastructure
 * CV Infrastructure & Cybersécurité
