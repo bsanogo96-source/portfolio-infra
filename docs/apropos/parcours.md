@@ -25,10 +25,12 @@ Ingénieur Réseaux, Infrastructures et Cybersécurité avec plus de 8 ans d'exp
 
 | Période | Formation | Établissement |
 | :--- | :--- | :--- |
-| Oct. 2025 – en cours | Mastère Cloud et Cybersécurité — préparation au titre *Expert Réseaux, Infrastructures et Sécurité* - Axes du Mastère : gouvernance, conception et pilotage d'infrastructures systèmes et réseaux, sécurité des SI et conduite du changement
-(RNCP39781, certificateur 3iL Ingénieurs) | IMIE Paris |
+| Oct. 2025 – en cours | Mastère Cloud et Cybersécurité — titre *Expert Réseaux, Infrastructures et Sécurité* (RNCP39781, 3iL Ingénieurs) | IMIE Paris |
 | Déc. 2023 – mars 2024 | Formation intensive d'anglais (préparation TOEFL) | BT Institute (Ghana) |
 | 2010 – 2015 | Master Professionnel Sciences et Technologie — Ingénieur Réseaux et Télécoms | Université Gaston Berger de Saint-Louis (Sénégal) |
+
+*Axes du Mastère (IMIE Paris) :* gouvernance, conception et pilotage d'infrastructures systèmes et réseaux, sécurité des SI et conduite du changement.
+
 
 
 ---
