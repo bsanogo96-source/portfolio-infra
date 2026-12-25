@@ -21,17 +21,22 @@ Ingénieur Réseaux, Infrastructures et Cybersécurité avec plus de 8 ans d'exp
 
 ---
 
-## Formation
+## Formations
 
-* **Mastère Expert Réseaux, Infrastructures et Sécurité (Bac+5, RNCP39781)** — IMIE Paris *(10/2025 – 10/2027, en cours)*
-* **Master Informatique, Réseaux et Télécommunications** — Université Gaston Berger, Sénégal *(2013 – 2015)*
-* **Licence Informatique, Réseaux et Télécommunications** — Université Gaston Berger, Sénégal *(2010 – 2013)*
+| Période | Formation | Établissement |
+| :--- | :--- | :--- |
+| Oct. 2025 – en cours | Mastère Cloud et Cybersécurité — préparation au titre *Expert Réseaux, Infrastructures et Sécurité* *Axes du Mastère (IMIE Paris) :* gouvernance, conception et pilotage d'infrastructures systèmes et réseaux, sécurité des SI et conduite du changement
+(RNCP39781, certificateur 3iL Ingénieurs) | IMIE Paris |
+| Déc. 2023 – mars 2024 | Formation intensive d'anglais (préparation TOEFL) | BT Institute (Ghana) |
+| 2010 – 2015 | Master Professionnel Sciences et Technologie — Ingénieur Réseaux et Télécoms | Université Gaston Berger de Saint-Louis (Sénégal) |
+
 
 ---
 
 ## Certifications
 
-* **Obtenue :** ISC2 Certified in Cybersecurity (CC) — *23 octobre 2026*
+* **Obtenue :** RNCP39781BC04 : Piloter les Projets et la conduite du Changement de niveau 7 Groupe 3iL — *Octobre 2026*
+* **Obtenue :** ISC2 Certified in Cybersecurity (CC) — *23 Octobre 2026*
 * **Badges Cisco Networking Academy :** Network Support and Security, Networking Devices and Initial Configuration, Networking Basics, Introduction to Cybersecurity — [credly.com/users/boubacar-sanogo](https://www.credly.com/users/boubacar-sanogo)
 * **En préparation :** Microsoft Azure AZ-104, Cisco CCNA 200-301, Red Hat RHCSA (EX200), Fortinet NSE 4
 
